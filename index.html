@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="description" content="Itemogeng - Web Developer, Mobile App Developer & Graphic Designer based in Pretoria. Professional portfolio with WhatsApp booking."/>
+    <title>Itemogeng | Web • App • Design</title>
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" 
+          integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" 
+          crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" 
+          rel="stylesheet">
+
+    <!-- Your stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- ────────────────────────────────────────────────
+         NAVBAR
+    ──────────────────────────────────────────────── -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- Logo -->
+            <div class="logo">
+                <div class="logo-circle">I</div>
+                <span>Itemogeng</span>
+            </div>
+
+            <!-- Desktop Menu -->
+            <div class="nav-links desktop-menu">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#portfolio">Portfolio</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <!-- Desktop WhatsApp Button -->
+            <a href="https://wa.me/27821234567?text=Hi%20Itemogeng%2C%20I%27d%20like%20to%20book%20a%20consultation%20📅"
+               target="_blank" rel="noopener noreferrer" class="btn-book desktop-btn">
+                <i class="fab fa-whatsapp"></i> BOOK VIA WHATSAPP
+            </a>
+
+            <!-- Hamburger Button (mobile) -->
+            <button id="hamburger" class="hamburger" aria-label="Toggle menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="mobile-menu">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+
+            <a href="https://wa.me/27821234567?text=Hi%20Itemogeng%2C%20I%27d%20like%20to%20book%20a%20consultation%20📅"
+               target="_blank" rel="noopener noreferrer" class="btn-book mobile-book">
+                <i class="fab fa-whatsapp"></i> BOOK CONSULTATION
+            </a>
+        </div>
+    </nav>
+
+    <!-- ────────────────────────────────────────────────
+         HERO
+    ──────────────────────────────────────────────── -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="location">JOHANNESBURG, SOUTH AFRICA</p>
+            <h1>HI, I'M <span>ITEMOGENG HENSLEY</span></h1>
+            <p class="tagline">Web Developer • Mobile App Developer • Graphic Designer</p>
+
+            <div class="hero-buttons">
+                <a href="#portfolio" class="btn-primary">
+                    <i class="fas fa-eye"></i> SEE MY WORK
+                </a>
+                <a href="https://wa.me/27637627024?text=Hi%20Itemogeng%2C%20I'm%20interested%20in%20working%20together%20👋"
+                   target="_blank" rel="noopener noreferrer" class="btn-outline">
+                    <i class="fab fa-whatsapp"></i> LET'S CHAT
+                </a>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <span>SCROLL TO EXPLORE</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- ────────────────────────────────────────────────
+         ABOUT
+    ──────────────────────────────────────────────── -->
+    <section id="about" class="section about">
+        <div class="container grid-2">
+            <div class="about-image">
+                <img src="https://img.freepik.com/free-photo/technology-unicorn-venture-workspace-with-pc-used-conduct-code-reviews_482257-118729.jpg?semt=ais_hybrid&w=740&q=80" 
+                     alt="Itemogeng portrait" loading="lazy">
+            </div>
+
+            <div class="about-text">
+                <div class="availability">
+                    <span class="dot"></span> AVAILABLE FOR FREELANCE & PROJECTS
+                </div>
+
+                <h2>Crafting digital experiences that stand out</h2>
+
+                <p>
+                    I'm a Qualified creative developer from North West_Madibogo  with 2+ years of experience turning ideas into beautiful, functional digital products. 
+                    I specialize in modern websites, cross-platform mobile apps, and high-impact graphic & branding design.
+                </p>
+
+                <div class="stats">
+                    <div><strong class="highlight">22+</strong><span>Projects</span></div>
+                    <div><strong class="highlight">15+</strong><span>Clients</span></div>
+                    <div><strong class="highlight">4.9</strong><span>Rating</span></div>
+                </div>
+
+                <a href="#contact" class="btn-primary">
+                    LET'S BUILD SOMETHING AMAZING <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ────────────────────────────────────────────────
+         SERVICES
+    ──────────────────────────────────────────────── -->
+    <section id="services" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="overline">WHAT I OFFER</span>
+                <h2>Services</h2>
+            </div>
+
+            <div class="grid-3">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&auto=format&fit=crop" 
+                         alt="Web development" loading="lazy">
+                    <div class="card-content">
+                        <i class="fas fa-globe icon-large"></i>
+                        <h3>Web Development</h3>
+                        <p>Responsive websites, web apps, e-commerce stores, dashboards — built with modern tools (React, Next.js, Tailwind, etc.)</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="pictures/app dev.webp" 
+                         alt="Mobile development" loading="lazy">
+                    <div class="card-content">
+                        <i class="fas fa-mobile-screen-button icon-large"></i>
+                        <h3>Mobile Apps</h3>
+                        <p>Cross-platform iOS & Android apps with React Native & Flutter — from MVP to polished product.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://cdn.sanity.io/images/8zqcc24c/production/96c9a1a88070c171c153f7ea07db9de15d401205-2720x1736.png?fit=max&auto=format" 
+                         alt="Graphic design" loading="lazy">
+                    <div class="card-content">
+                        <i class="fas fa-palette icon-large"></i>
+                        <h3>Graphic Design</h3>
+                        <p>Logos, brand identity, social media assets, UI/UX mockups, posters — clean and memorable visuals.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ────────────────────────────────────────────────
+         PORTFOLIO (simple version – no JS filter yet)
+    ──────────────────────────────────────────────── -->
+    <section id="portfolio" class="section portfolio">
+        <div class="container">
+            <div class="section-header">
+                <span class="overline">PROJECTS THAT I HAVE WORKED ON</span>
+                <h2>let me work on your next project.</h2>
+            </div>
+
+            <div class="grid-3">
+                <!-- Repeat this card pattern for your real projects -->
+                <div class="project-card">
+                    <img src="https://s.tmimgcdn.com/scr/800x500/268500/haine-ecommerce-shop-for-fashion-clothing-and-online-store-elementor-wordpress-woocommerce-theme_268567-3-original.png" 
+                         alt="Project 1" loading="lazy">
+                    <div class="project-info">
+                        <span class="category">Web Dev</span>
+                        <h4>E-commerce Fashion Store</h4>
+                        <p>Next.js  • mongobd • Admin dashboard</p>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <img src="https://cdn.hashnode.com/res/hashnode/image/upload/v1690452730082/6ad65720-09c2-43ee-a570-bf0790e4abf4.png" 
+                         alt="Project 2" loading="lazy">
+                    <div class="project-info">
+                        <span class="category">Mobile App</span>
+                        <h4>Fitness Tracker App</h4>
+                        <p>React Native • Firebase • Social features</p>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <img src="https://img.freepik.com/premium-psd/realistic-coffee-brand-identity-stationery-mockup_115122-1194.jpg?semt=ais_hybrid&w=740&q=80" 
+                         alt="Project 3" loading="lazy">
+                    <div class="project-info">
+                        <span class="category">Branding</span>
+                        <h4>Coffee Shop Identity</h4>
+                        <p>Logo • Packaging • Event Branding • Social assets</p>
+                    </div>
+                </div>
+
+             
+            </div>
+        </div>
+    </section>
+
+    <!-- ────────────────────────────────────────────────
+         CONTACT
+    ──────────────────────────────────────────────── -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Let's create something together</h2>
+                <p>Book a free 30-minute consultation or drop me a message</p>
+            </div>
+
+            <div class="whatsapp-big-cta">
+                <a href="https://wa.me/27637627024?text=Hi%20Itemogeng%2C%20I'd%20like%20to%20book%20a%20free%2030-minute%20consultation%20please%20📅"
+                   target="_blank" rel="noopener noreferrer" class="whatsapp-big-btn">
+                    <i class="fab fa-whatsapp"></i>
+                    <div>
+                        <div class="small">BOOK NOW ON</div>
+                        <div>WHATSAPP</div>
+                    </div>
+                </a>
+            </div>
+
+            <p class="or-text">— OR SEND A MESSAGE BELOW —</p>
+
+            <!-- Netlify form -->
+            <form name="contact" method="POST" data-netlify="true" class="contact-form">
+                <input type="hidden" name="form-name" value="contact" />
+
+                <input type="text" name="name" placeholder="Your Name" required autocomplete="name" />
+                <input type="email" name="email" placeholder="Email Address" required autocomplete="email" />
+                <textarea name="message" rows="6" placeholder="Tell me about your project or idea..." required></textarea>
+
+                <button type="submit" class="btn-primary full-width">
+                    SEND MESSAGE
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ────────────────────────────────────────────────
+         FOOTER
+    ──────────────────────────────────────────────── -->
+    <footer>
+        <div class="container text-center">
+            <p>© 2026 Itemogeng developer</p>
+            <p class="small">Made with passion • </p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp button -->
+    <a href="https://wa.me/27637627024?text=Hi%20Itemogeng%2C%20I%20saw%20your%20portfolio%20and%20would%20love%20to%20chat%20👋"
+       target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Your JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
